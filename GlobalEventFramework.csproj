@@ -11,7 +11,7 @@
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
-		<PackageReference Include="ExMod.Exiled" Version="9.15.1" />
+		<PackageReference Include="ExMod.Exiled" Version="10.0.0-beta1" />
 
 	</ItemGroup>
 
@@ -19,10 +19,11 @@
 		<Reference Include="Assembly-CSharp-firstpass" HintPath="$(EXILED_REFERENCES)\Assembly-CSharp-firstpass.dll" Publicize="true" />
 		<Reference Include="Assembly-CSharp" HintPath="$(EXILED_REFERENCES)\Assembly-CSharp.dll" />
 		<Reference Include="0Harmony" HintPath="$(EXILED_REFERENCES)\0Harmony.dll" />
+		<Reference Include="DigitalDust" HintPath="$(EXILED_REFERENCES)\DigitalDust.dll" />
 		<Reference Include="System.ComponentModel.Composition" HintPath="$(EXILED_REFERENCES)\System.ComponentModel.Composition.dll" />
 		<Reference Include="UnityEngine.CoreModule" HintPath="$(EXILED_REFERENCES)\UnityEngine.CoreModule.dll" />
 		<Reference Include="UnityEngine" HintPath="$(EXILED_REFERENCES)\UnityEngine.dll" />
-		<Reference Include="HintServiceMeow" HintPath="$(EXILED_REFERENCES)\HintServiceMeow-Exiled.dll" />
+		<Reference Include="HintServiceMeow" HintPath="$(EXILED_REFERENCES)\HintServiceMeow.dll" />
 		<Reference Include="UnityEngine.PhysicsModule" HintPath="$(EXILED_REFERENCES)\UnityEngine.PhysicsModule.dll" />
 		<Reference Include="Mirror" HintPath="$(EXILED_REFERENCES)\Mirror.dll" Publicize="true" />
 		<Reference Include="LabApi" HintPath="$(EXILED_REFERENCES)\LabApi.dll" />

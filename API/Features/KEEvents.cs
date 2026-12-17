@@ -295,7 +295,7 @@ namespace GlobalEventFramework.API.Features
         }
 
         public virtual void LogRegister() => 
-            Log.Send($"REGISTERED {Name}", Discord.LogLevel.Info, ConsoleColor.Blue);
+            Log.Send($"REGISTERED {Name}", Exiled.API.Enums.LogLevel.Info, ConsoleColor.Blue);
 
         public string Parse()
         {
